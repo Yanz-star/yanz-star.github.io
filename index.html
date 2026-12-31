@@ -1,35 +1,37 @@
 <!DOCTYPE html>
-<html lang="ms"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NightOwl 🦉</title>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YANZ05 | NightOwl</title>
 <style>
-body{margin:0;min-height:100vh;display:flex;justify-content:center;align-items:center;background:#000;color:#fff;font-family:Arial;text-align:center;padding:20px;box-sizing:border-box;overflow:hidden}
-canvas{position:fixed;inset:0;opacity:.35}
-.card{position:relative;width:100%;max-width:380px}
-img{width:140px;height:140px;border-radius:50%;object-fit:cover;border:3px solid #00ff41;box-shadow:0 0 25px #00ff41}
-h1{margin:16px 0 4px;font-size:32px;text-shadow:0 0 12px #00ff41}
-p{color:#00ff41;margin:0 0 24px}
-a{display:block;margin:12px 0;padding:16px;border:1px solid #00ff41;border-radius:14px;color:#fff;text-decoration:none;font-weight:bold;background:rgba(0,20,0,.85)}
-a:active{background:#00ff41;color:#000}
-</style></head><body>
-<canvas id="m"></canvas>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+  body { background:#050008; color:#fff; min-height:100vh; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+  canvas { position:fixed; inset:0; opacity:.35; }
+  .card { position:relative; text-align:center; padding:40px 25px; width:90%; max-width:380px; border:1px solid #b026ff; border-radius:20px; background:rgba(10,0,20,.85); box-shadow:0 0 25px rgba(176,38,255,.5); }
+  .owl { font-size:80px; filter:drop-shadow(0 0 18px #b026ff); }
+  h1 { font-size:42px; letter-spacing:3px; color:#d580ff; text-shadow:0 0 15px #b026ff; margin-top:10px; }
+  p { color:#ccc; margin:10px 0 25px; letter-spacing:2px; font-size:13px; }
+  a { display:block; margin:12px 0; padding:14px; border:1px solid #b026ff; border-radius:12px; color:#fff; text-decoration:none; font-weight:bold; letter-spacing:1px; transition:.3s; }
+  a:hover { background:#b026ff; box-shadow:0 0 20px #b026ff; }
+</style>
+</head>
+<body>
+<canvas id="rain"></canvas>
 <div class="card">
-<img src="4a2783a4-ea8e-76d0-2d1f-adbced1ee25a.jpeg">
-<h1>NightOwl 🦉</h1>
-<p>YANZ05</p>
-
-<a href="https://www.tiktok.com/@yanzsuhaimi05">🎵 TikTok</a>
-
-<a href="https://www.instagram.com/_yanz_05">📸 Instagram</a>
-<a href="https://www.facebook.com/100018872111501">👍 Facebook</a>
+  <div class="owl">🦉</div>
+  <h1>YANZ05</h1>
+  <p>NIGHTOWL • STAY SILENT, MOVE SMART</p>
+  <a href="https://www.tiktok.com/@yanz05. target="_blank">🎵 TIKTOK</a>
+  <a href="https://www.instagram.com/_yanz_05" target="_blank">📸 INSTAGRAM</a>
+  <a href="https://www.facebook.com/100018872111501" target="_blank">👍 FACEBOOK</a>
 </div>
 <script>
-let c=document.getElementById('m'),x=c.getContext('2d');
-c.width=innerWidth;c.height=innerHeight;
-let s='01Yanz05NightOwl',d=Array(Math.floor(c.width/16)).fill(1);
-setInterval(()=>{x.fillStyle='rgba(0,0,0,.08)';x.fillRect(0,0,c.width,c.height);
-x.fillStyle='#00ff41';x.font='16px monospace';
-d.forEach((y,i)=>{x.fillText(s[Math.floor(Math.random()*s.length)],i*16,y*16);
-d[i]=y*16>c.height&&Math.random()>.98?0:y+1})},50);
-</script></body></html>
-
+  const c=document.getElementById('rain'),x=c.getContext('2d');
+  c.width=innerWidth;c.height=innerHeight;
+  const huruf='01YANZ05NIGHTOWL',kolum=Math.floor(c.width/18),jatuh=Array(kolum).fill(1);
+  setInterval(()=>{x.fillStyle='rgba(5,0,8,.08)';x.fillRect(0,0,c.width,c.height);x.fillStyle='#b026ff';x.font='15px monospace';
+  jatuh.forEach((y,i)=>{x.fillText(huruf[Math.floor(Math.random()*huruf.length)],i*18,y*18);jatuh[i]=y*18>c.height&&Math.random()>.98?0:y+1;});},50);
+</script>
+</body>
+</html>
