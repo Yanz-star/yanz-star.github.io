@@ -1,28 +1,33 @@
 <!DOCTYPE html>
-<html lang="ms">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yanz | Link Bio</title>
+<html lang="ms"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NightOwl 🦉</title>
 <style>
-*{box-sizing:border-box;font-family:Arial,sans-serif}
-body{margin:0;min-height:100vh;background:linear-gradient(160deg,#12001f,#3b0764,#831843);color:white;text-align:center;padding:50px 20px}
-.avatar{width:110px;height:110px;margin:auto;border-radius:50%;background:linear-gradient(45deg,#f59e0b,#ec4899,#8b5cf6);display:flex;align-items:center;justify-content:center;font-size:48px;font-weight:bold;border:4px solid white}
-h1{margin:18px 0 5px;font-size:34px}
-p{opacity:.9;margin:5px 0 30px;line-height:1.5}
-a{display:block;max-width:420px;margin:14px auto;padding:17px;background:rgba(255,255,255,.14);color:white;text-decoration:none;font-weight:bold;border-radius:16px;border:1px solid rgba(255,255,255,.35)}
-small{opacity:.6}
-</style>
-</head>
-<body>
-<div class="avatar">Y</div>
-<h1>Yanz</h1>
-<p>Pelangi Jingga ✨<br>Allahumma Solli ala Sayyidina Muhammad wa'ala Ali Sayyidina Muhammad 🥰<br>Pencipta digital • Sandakan</p>
-<a href="https://tiktok.com/@yanzsuhaimi05">🎵 TikTok @yanzsuhaimi05</a>
-<a href="https://instagram.com/_yanz_05">📸 Instagram @_yanz_05</a>
-<a href="https://threads.com/@_yanz_05">🧵 Threads @_yanz_05</a>
-<a href="https://facebook.com/100018872111501">👍 Facebook Pelangi Jingga</a>
-<br><small>yanz-star.github.io</small>
-</body>
-</html>
+body{margin:0;min-height:100vh;display:flex;justify-content:center;align-items:center;background:#000;color:#fff;font-family:Arial;text-align:center;padding:20px;box-sizing:border-box;overflow:hidden}
+canvas{position:fixed;inset:0;opacity:.35}
+.card{position:relative;width:100%;max-width:380px}
+img{width:140px;height:140px;border-radius:50%;object-fit:cover;border:3px solid #00ff41;box-shadow:0 0 25px #00ff41}
+h1{margin:16px 0 4px;font-size:32px;text-shadow:0 0 12px #00ff41}
+p{color:#00ff41;margin:0 0 24px}
+a{display:block;margin:12px 0;padding:16px;border:1px solid #00ff41;border-radius:14px;color:#fff;text-decoration:none;font-weight:bold;background:rgba(0,20,0,.85)}
+a:active{background:#00ff41;color:#000}
+</style></head><body>
+<canvas id="m"></canvas>
+<div class="card">
+<img src="4a2783a4-ea8e-76d0-2d1f-adbced1ee25a.jpeg">
+<h1>NightOwl 🦉</h1>
+<p>@yanz05 • YANZ05</p>
+<a href="https://www.tiktok.com/">🎵 TikTok</a>
+<a href="https://www.instagram.com/_yanz_05">📸 Instagram</a>
+<a href="https://www.facebook.com/100018872111501">👍 Facebook</a>
+</div>
+<script>
+let c=document.getElementById('m'),x=c.getContext('2d');
+c.width=innerWidth;c.height=innerHeight;
+let s='01Yanz05NightOwl',d=Array(Math.floor(c.width/16)).fill(1);
+setInterval(()=>{x.fillStyle='rgba(0,0,0,.08)';x.fillRect(0,0,c.width,c.height);
+x.fillStyle='#00ff41';x.font='16px monospace';
+d.forEach((y,i)=>{x.fillText(s[Math.floor(Math.random()*s.length)],i*16,y*16);
+d[i]=y*16>c.height&&Math.random()>.98?0:y+1})},50);
+</script></body></html>
 
